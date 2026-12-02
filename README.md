@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📊 Telco Customer Churn Prediction
 
 A **Streamlit web app** that predicts whether a telecommunications customer is likely to churn (and estimates churn probability) using a machine learning model trained on the **Telco Customer Churn dataset**.  
@@ -84,3 +85,6 @@ If a customer is predicted to churn, `suggest_retention_strategies` evaluates th
 ## 📜 License
 
 This project is licensed under the MIT License.
+=======
+# Customer_churn
+>>>>>>> e8f59fb24467dfa75b570a7d0251460964c7a0a9
