@@ -86,5 +86,4 @@ If a customer is predicted to churn, `suggest_retention_strategies` evaluates th
 
 This project is licensed under the MIT License.
 =======
-# Customer_churn
->>>>>>> e8f59fb24467dfa75b570a7d0251460964c7a0a9
+
